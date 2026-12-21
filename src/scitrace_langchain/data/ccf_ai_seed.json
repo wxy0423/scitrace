@@ -1,0 +1,18 @@
+{
+  "title": "CCF 人工智能分类页：12 种期刊的局部核对快照",
+  "scope": "仅包含已核对的部分人工智能期刊，不是完整 CCF 目录，不包含会议或 SCI/JCR/CAS 数据。未匹配表示本地目录未覆盖或名称未匹配，并不表示未被 CCF 推荐。使用核对时的渠道级别，不推断论文发表当年的等级。",
+  "entries": [
+    {"scheme":"CCF","venue":"Artificial Intelligence","rank":"A","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"IEEE Transactions on Pattern Analysis and Machine Intelligence","rank":"A","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"International Journal of Computer Vision","rank":"A","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Journal of Machine Learning Research","rank":"A","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Computer Vision and Image Understanding","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"IEEE Transactions on Neural Networks and Learning Systems","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"IEEE Transactions on Cybernetics","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"IEEE Transactions on Affective Computing","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Pattern Recognition","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Neural Networks","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Machine Learning","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"},
+    {"scheme":"CCF","venue":"Journal of Artificial Intelligence Research","rank":"B","publication_type":"journal","year":2026,"category":"人工智能","edition":"人工智能分类页快照，2026-10-19；非完整第七版","source_url":"https://www.ccf.org.cn/Academic_Evaluation/AI/","checked_at":"2026-10-19"}
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "product": "scitrace-langchain",
+  "version": "0.1.0",
+  "recorded_date": "2026-10-21",
+  "source_product": "SciTrace Docs 0.16.4",
+  "environment": {
+    "python": "3.11.3",
+    "platform": "win32",
+    "dependencies": {
+      "langchain": "1.4.6",
+      "langchain-core": "1.6.12",
+      "langgraph": "1.2.16",
+      "langchain-deepseek": "1.1.1",
+      "langchain-openai": "1.7.2",
+      "langgraph-checkpoint-sqlite": "3.1.2"
+    },
+    "openjiuwen_installed": false
+  },
+  "application_tests": {
+    "tests": "325",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "time": "97.463"
+  },
+  "workflow_scenarios": [
+    {
+      "receipt": "qa-001",
+      "task_type": "qa",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 8,
+      "observed_synthetic_tokens": 240,
+      "peak_parallel_specialist_requests": 2,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "research-001",
+      "task_type": "research",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 10,
+      "observed_synthetic_tokens": 300,
+      "peak_parallel_specialist_requests": 3,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "implementation-001",
+      "task_type": "implementation",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 10,
+      "observed_synthetic_tokens": 300,
+      "peak_parallel_specialist_requests": 3,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "review-001",
+      "task_type": "article_review",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 10,
+      "observed_synthetic_tokens": 300,
+      "peak_parallel_specialist_requests": 3,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "matrix-001",
+      "task_type": "evidence_matrix",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 10,
+      "observed_synthetic_tokens": 300,
+      "peak_parallel_specialist_requests": 3,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "discovery-002",
+      "task_type": "literature_discovery",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 7,
+      "observed_synthetic_tokens": 210,
+      "peak_parallel_specialist_requests": 1,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "discovery-repair-001",
+      "task_type": "literature_discovery",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 9,
+      "observed_synthetic_tokens": 270,
+      "peak_parallel_specialist_requests": 1,
+      "provider_calls": 0
+    },
+    {
+      "receipt": "feedback-001",
+      "task_type": "qa",
+      "passed": true,
+      "roles_called": 5,
+      "framework_calls": 12,
+      "observed_synthetic_tokens": 360,
+      "peak_parallel_specialist_requests": 2,
+      "provider_calls": 0
+    }
+  ],
+  "provider_wire_test": {
+    "test": "tests/test_langchain_wire.py",
+    "result": "passed_in_application_suite",
+    "client": "actual ChatDeepSeek / create_agent / StateGraph",
+    "transport": "httpx.MockTransport; no external request"
+  },
+  "local_startup": {
+    "passed": true,
+    "launch": "start.ps1",
+    "version": "0.1.0",
+    "runtime": "LangChain agents / LangGraph StateGraph",
+    "port": 18770,
+    "demo_documents": 10,
+    "extractive_gate_ok": true,
+    "replay_ok": true,
+    "model_configured": false,
+    "paid_model_calls": 0,
+    "server_stopped_after_check": true
+  },
+  "frontend": {
+    "javascript_syntax": "passed",
+    "handler_scenarios": 23,
+    "saved_answer_render_checks": 3,
+    "real_browser_visual_test": false
+  },
+  "retrieval_demo": {
+    "queries": 68,
+    "labels": "assistant-authored source-checked public documentation; external human review pending",
+    "reference_coverage": {
+      "bm25": 0.896552,
+      "dense": 0.706897,
+      "hybrid": 0.775862
+    }
+  },
+  "original_source_verification": {
+    "files_checked": 146,
+    "changed_files": [],
+    "all_match_original_sha256": true
+  },
+  "installation": {
+    "editable_install_in_isolated_venv": "passed",
+    "pip_check": "No broken requirements found",
+    "fresh_other_device_install": "not tested"
+  },
+  "paid_provider_calls": 0,
+  "real_provider_acceptance": "pending user startup with locally entered credentials",
+  "packaged_source_revalidation": {
+    "status": "passed",
+    "archive_file_hashes": "all verified",
+    "run_directory": "extracted standalone source root",
+    "api_and_sdk_wire_tests": 3,
+    "offline_team_qa": {
+      "passed": true,
+      "roles_called": 5,
+      "feedback_requests": 3,
+      "revision_rounds": 1,
+      "task_state_verified": true,
+      "provider_calls": 0
+    },
+    "documentation_links": "no missing local Markdown targets",
+    "architecture_module_paths": "all exist"
+  },
+  "limitations": [
+    "Explicit scripted and HTTP fixture models validate execution, not real model quality.",
+    "No demonstrated quality advantage of five agents over one model.",
+    "Checkpoint state persists locally; public resume/HITL interface is not implemented.",
+    "Ready branches execute in parallel waves with validation between waves.",
+    "Original scientific experiment/paper/submission pipeline is not ported as a whole.",
+    "Institutional SCIE/JCR datasets and private documents are not included."
+  ]
+}

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1140" viewBox="0 0 1200 1140" role="img" aria-labelledby="title desc">
+<title id="title">SciTrace LangChain 系统框架</title><desc id="desc">FastAPI 产品服务连接 LangChain 单模型或 LangGraph 多角色流程，程序检查依赖、权限、预算与来源，结果和检查点本地保存。</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#53796f"/></marker></defs>
+<style>text{font-family:Segoe UI,Microsoft YaHei,sans-serif;fill:#1c3d36}.title{font-size:29px;font-weight:700}.h{font-size:19px;font-weight:600}.s{font-size:15px}.note{font-size:14px;fill:#4a685e}.card{fill:white;stroke:#bbd0c8;stroke-width:1.5}.edge{stroke:#53796f;stroke-width:2;fill:none;marker-end:url(#arrow)}</style>
+<rect width="1200" height="1140" fill="#f1f6f3"/><text x="45" y="54" class="title">SciTrace LangChain · 科研资料辅助系统</text>
+<text x="45" y="84" class="note">独立项目 0.1.0 ｜默认 8770 ｜LangChain Agent + LangGraph StateGraph</text>
+<rect class="card" x="45" y="115" width="1110" height="100" rx="12"/>
+<text class="h" x="63" y="145">网页 / FastAPI / 后台任务</text>
+<text class="s" x="63" y="173">项目与版本 · 文档问答 · 调研 · 论文搜集 · 开放全文 · 矩阵 · 审校 · 渠道资料库 · 回放导出</text>
+<path class="edge" d="M600 215 V245"/>
+<rect class="card" x="45" y="245" width="340" height="130" rx="12"/>
+<text class="h" x="63" y="275">本地业务与检索</text>
+<text class="s" x="63" y="303">SQLite 项目、资料和审计</text>
+<text class="s" x="63" y="327">BM25 / LSA / RRF / 自动路由</text>
+<text class="s" x="63" y="351">Crossref / OpenAlex / PMC</text>
+<rect class="card" x="415" y="245" width="340" height="130" rx="12"/>
+<text class="h" x="433" y="275">单模型路径</text>
+<text class="s" x="433" y="303">LangChain ChatDeepSeek / ChatOpenAI</text>
+<text class="s" x="433" y="327">限定检索片段与 JSON 回答</text>
+<text class="s" x="433" y="351">主服务逐条检查来源与数字</text>
+<rect class="card" x="785" y="245" width="370" height="130" rx="12"/>
+<text class="h" x="803" y="275">协作路径：独立 worker</text>
+<text class="s" x="803" y="303">LangGraph StateGraph + Send</text>
+<text class="s" x="803" y="327">LangChain create_agent / ToolStrategy</text>
+<text class="s" x="803" y="351">同一独立虚拟环境；默认关闭追踪</text>
+<path class="edge" d="M970 375 V405 H600 V432"/>
+<rect class="card" x="250" y="432" width="700" height="106" rx="12"/>
+<text class="h" x="268" y="462">Leader 计划 → 程序检查 → 就绪任务分发</text>
+<text class="s" x="268" y="490">五角色模板；只允许预设槽位和工具；检查依赖、环、预算</text>
+<text class="s" x="268" y="514">自适应问答可跳过 Analyst；保留独立 Auditor</text>
+<path class="edge" d="M440 538 V566 H300 V585"/>
+<path class="edge" d="M760 538 V566 H890 V585"/>
+<rect class="card" x="75" y="585" width="450" height="110" rx="12"/>
+<text class="h" x="93" y="615">Evidence · 证据与补查</text>
+<text class="s" x="93" y="643">选择当前版本原文、回应具体补证</text>
+<text class="s" x="93" y="667">只读候选片段；不任意读文件或上网</text>
+<rect class="card" x="675" y="585" width="450" height="110" rx="12"/>
+<text class="h" x="693" y="615">Analyst · 拆解与条件分析</text>
+<text class="s" x="693" y="643">检索诊断、方法比较、实验条件和查询计划</text>
+<text class="s" x="693" y="667">与 Evidence 在依赖允许时并行</text>
+<path class="edge" d="M300 695 V720 H600 V745"/>
+<path class="edge" d="M890 695 V720 H600"/>
+<rect class="card" x="250" y="745" width="700" height="85" rx="12"/>
+<text class="h" x="268" y="775">Writer → Auditor → Leader 发布决定</text>
+<text class="s" x="268" y="803">写作与独立核对；最多一次修订复审；程序逐批次验证结果</text>
+<path class="edge" d="M950 782 H1150 V625 H1125"/>
+<text x="970" y="847" class="note">限定补证 / 讨论</text>
+<path class="edge" d="M600 830 V870"/>
+<rect class="card" x="45" y="870" width="1110" height="110" rx="12"/>
+<text class="h" x="63" y="900">主服务再次核对 → 正式结果 / 保留失败与未解决项</text>
+<text class="s" x="63" y="928">原文哈希 · 引用与数字 · 角色/依赖执行凭据 · 原稿锚点 · 回放与导出</text>
+<text class="s" x="63" y="952">独立任务记录 tasks.sqlite3、事件 events.jsonl、图检查点 checkpoints.sqlite3</text>
+<text x="45" y="1024" class="note">调度：并行当前就绪批次 → 批次完成后校验 → 解锁下一批。不是原 SDK 的持续事件总线。</text>
+<text x="45" y="1054" class="note">检查点供本地诊断；本版没有公开续跑接口。业务备份不含图运行目录。</text>
+<text x="45" y="1084" class="note">原科研实验执行器、Scientific Rail 插件、论文生成与比赛提交管线保留在原项目。</text></svg>

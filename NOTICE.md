@@ -1,0 +1,19 @@
+# Attribution and scope
+
+SciTrace LangChain is a document QA and retrieval regression application developed in a SciTrace / JiuwenSwarm workspace. New application sources are distributed under Apache-2.0, as specified by LICENSE.
+
+The Markdown files under `src/scitrace_langchain/demo/docs` are copies of public openJiuwen/JiuwenSwarm documentation supplied with this workspace. Their original relative paths and SHA-256 digests are recorded in `demo/manifest.json`. They retain the original prose, examples and attribution. Linked images and related pages are not bundled. The sample reflects a local documentation snapshot; upstream behavior may evolve.
+
+Upstream repository: https://atomgit.com/openJiuwen/jiuwenswarm
+
+This independent edition migrates the SciTrace Docs 0.16.4 application to LangChain and LangGraph. No JiuwenSwarm framework snapshot or openJiuwen runtime is included or executed. Reused application modules and public demo documents retain their attribution. The original scientific competition pipeline is a separate project. The sample question labels are assistant-authored and source-checked; external human review is pending. No endorsement or independent benchmark status is implied.
+
+LangChain, LangGraph, langchain-core, langchain-openai, langchain-deepseek, LangSmith client libraries, OpenAI Python client, and SQLite checkpoint integrations are installed dependencies and retain their upstream licenses and notices. Their binaries are not included in the source archive. Exact tested versions are in requirements-lock.txt. LangSmith tracing is disabled by default.
+
+Third-party runtime components (FastAPI, Starlette, Uvicorn, HTTPX, NumPy, SciPy, scikit-learn and their dependencies) retain their respective upstream licenses. Python packages are installed by the user; package binaries are not redistributed in the source ZIP. Exact tested versions are listed in requirements-lock.txt.
+
+The v0.8 full-text parser additionally uses pypdf (BSD-3-Clause), python-docx (MIT), and lxml (BSD-3-Clause, with its upstream notices). These dependencies are installed separately, not redistributed as binaries. A public publisher PDF for DOI 10.3390/s18072060 was downloaded into an excluded local acceptance workspace to test extraction; its full text and binary are not included in the source release. User-uploaded documents retain their applicable rights and terms.
+
+The v0.7 academic example is intentionally flawed software-test material, not a real fall-detection experiment. Its independent reference includes one short, attributed abstract excerpt from Broadley et al., "Methods for the Real-World Evaluation of Fall Detection Technology: A Scoping Review", Sensors 2018, DOI 10.3390/s18072060 (publisher: https://www.mdpi.com/1424-8220/18/7/2060). The remaining test prose and task policies are project additions. Live Crossref results are stored in each user's workspace, outside this source distribution; metadata and abstracts retain applicable source terms. No publisher, Crossref or author endorsement is implied.
+
+The v0.12 CCF venue fact snapshot in src/scitrace_langchain/data/ccf_2026.json is extracted from the China Computer Federation's 2026 recommended venue catalog, as publicly provided by the University of Chinese Academy of Sciences (https://ai.ucas.ac.cn/index.php/zh-cn/jxjy/fzpy1/7675-ccf-2026). Official publication source: https://www.ccf.org.cn/Academic_Evaluation/By_category/. Per-record page/row locators and the source PDF digest are retained. The original PDF is not redistributed in the source package. These venue facts do not imply endorsement by CCF, UCAS, Clarivate or venue publishers. User-imported commercial catalog exports and private workspace databases are excluded from source releases. No SCIE/JCR rankings are fabricated or bundled without a source.

@@ -1,0 +1,60 @@
+{
+  "attribution": "openJiuwen/JiuwenSwarm project documentation, Apache-2.0",
+  "repository": "https://atomgit.com/openJiuwen/jiuwenswarm",
+  "sources": [
+    {
+      "source": "Session.md",
+      "original_path": "docs/en/Session.md",
+      "sha256": "5a70c5e0a539768cf1c0355b824e4ba3c1dddcd2bbf24a466b6f3093cb867bbe"
+    },
+    {
+      "source": "Skills.md",
+      "original_path": "docs/en/Skills.md",
+      "sha256": "2bd6b62013efc7b9b69e1f2f181a860b26fc4c64d34184ae8cfd9039f10a70aa"
+    },
+    {
+      "source": "TaskPlanning.md",
+      "original_path": "docs/en/TaskPlanning.md",
+      "sha256": "8fca04c3694fa98b859c4e40d4395fb8da148a590b8999076cc524cdf76ec0df"
+    },
+    {
+      "source": "Memory.md",
+      "original_path": "docs/en/Memory.md",
+      "sha256": "9fbb6f16713791b495c4d4855fe97029821296d79b6111de9b218b892114b0bb"
+    },
+    {
+      "source": "Logs.md",
+      "original_path": "docs/en/Logs.md",
+      "sha256": "4565ce41e0125b0e373a0fd0656cfd39b9b9f40fe4e1ac1b02ad4a1cfd5af16b"
+    },
+    {
+      "source": "ScheduledTasks.md",
+      "original_path": "docs/en/ScheduledTasks.md",
+      "sha256": "f7e881ca932b306101d633d533204e7b1076b5675bb94b4d0f212ba0a29e7ffb"
+    },
+    {
+      "source": "MCPConfiguration.md",
+      "original_path": "docs/en/MCPConfiguration.md",
+      "sha256": "621f9c6625f5f0a927f1ec554450e8ef8c2d86900c8fe89b1ae13d07013bc599"
+    },
+    {
+      "source": "Modes.md",
+      "original_path": "docs/en/Modes.md",
+      "sha256": "e27e1478fe5c64955439474177b1e29f0305e1fb4f623f485189628ae889580a"
+    },
+    {
+      "source": "会话.md",
+      "original_path": "docs/zh/会话.md",
+      "sha256": "c994fdb13f407ea9cb63e5a3e800e439cdb569928dae52a88e71d4c8ad6c3315"
+    },
+    {
+      "source": "日志.md",
+      "original_path": "docs/zh/日志.md",
+      "sha256": "8066ac7f6e3e50cf65701183ecb134bedf9ed0a1fe77adebeccd0babca963950"
+    }
+  ],
+  "questions": 68,
+  "answerable": 58,
+  "label_status": "Assistant-authored, source-checked demonstration; external human review pending.",
+  "scope": "Documentation snapshot facts, not independently verified behavior of a current upstream release."
+}
